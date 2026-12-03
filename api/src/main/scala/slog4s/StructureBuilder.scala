@@ -19,7 +19,7 @@ trait StructureBuilder[T] {
     */
   def double(value: Double): T
 
-  /** Converts [[java.lang.String]] value into desired type.
+  /** Converts [[scala.Predef.String]] value into desired type.
     */
   def string(value: String): T
 
@@ -35,7 +35,7 @@ trait StructureBuilder[T] {
     */
   def option(value: Option[T]): T
 
-  /** Converts a [[scala.collection.Map]] of [[java.lang.String]] keys into
+  /** Converts a [[scala.collection.Map]] of [[scala.Predef.String]] keys into
     * desired type.
     */
   def map(values: Map[String, T]): T
